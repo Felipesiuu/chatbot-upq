@@ -1,0 +1,23 @@
+# Tema visual del Chatbot UPQ: azul marino y rojo.
+# Si quieren igualar los tonos exactos de la universidad, basta con cambiar
+# los valores hexadecimales de aquí (y los de assets/estilos.css).
+
+[theme]
+base = "light"
+primaryColor = "#C8102E"            # rojo: botones, toggles, acentos
+backgroundColor = "#F4F6FB"         # fondo general
+secondaryBackgroundColor = "#E6EAF2"
+textColor = "#14213D"
+borderColor = "#D3DAE6"
+linkColor = "#0E2A5C"
+baseRadius = "large"
+showWidgetBorder = true
+headingFontWeights = [700, 700, 600]
+
+[theme.sidebar]
+backgroundColor = "#0E2A5C"         # azul marino
+secondaryBackgroundColor = "#173A75"
+textColor = "#F4F6FB"
+primaryColor = "#E63946"            # rojo un poco más claro para que resalte sobre el marino
+borderColor = "#2A4A85"
+linkColor = "#FF8A8A"

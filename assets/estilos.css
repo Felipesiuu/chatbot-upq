@@ -1,0 +1,119 @@
+/* Estilos extra del Chatbot UPQ (los colores base viven en .streamlit/config.toml). */
+
+/* Ancho cómodo de lectura y menos espacio vacío arriba */
+.block-container {
+    max-width: 860px;
+    padding-top: 2rem;
+}
+header[data-testid="stHeader"] {
+    background: transparent;
+}
+
+/* --- Encabezado ---------------------------------------------------------- */
+.upq-hero {
+    background: linear-gradient(135deg, #0A1F45 0%, #0E2A5C 55%, #1B3D7A 100%);
+    border-bottom: 5px solid #C8102E;
+    color: #FFFFFF;
+    border-radius: 1.25rem;
+    padding: 1.6rem 1.8rem;
+    margin-bottom: 0.5rem;
+    box-shadow: 0 10px 30px rgba(10, 31, 69, 0.30);
+    position: relative;
+    overflow: hidden;
+}
+.upq-hero::after {               /* círculo decorativo */
+    content: "";
+    position: absolute;
+    right: -60px;
+    top: -60px;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: rgba(200, 16, 46, 0.30);
+}
+.upq-hero h1 {
+    color: #FFFFFF;
+    font-size: 1.9rem;
+    margin: 0 0 0.25rem 0;
+    padding: 0;
+}
+.upq-hero p {
+    margin: 0;
+    opacity: 0.85;
+    font-size: 0.95rem;
+}
+.upq-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+.upq-chip {
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 999px;
+    padding: 0.2rem 0.75rem;
+    font-size: 0.8rem;
+}
+.upq-chip b {
+    color: #FF8A8A;
+}
+
+/* --- Burbujas del chat --------------------------------------------------- */
+[data-testid="stChatMessage"] {
+    background: #FFFFFF;
+    border: 1px solid #E1E7F2;
+    border-radius: 1.1rem;
+    padding: 0.9rem 1.1rem;
+    margin-bottom: 0.6rem;
+    box-shadow: 0 2px 8px rgba(14, 42, 92, 0.06);
+}
+/* Mensajes del usuario: alineados a la derecha y en azul marino */
+[data-testid="stChatMessage"]:has([aria-label="Chat message from user"]) {
+    flex-direction: row-reverse;
+    background: #0E2A5C;
+    border-color: #0E2A5C;
+    margin-left: 15%;
+}
+[data-testid="stChatMessage"]:has([aria-label="Chat message from user"]) [data-testid="stChatMessageContent"] {
+    text-align: right;
+}
+[data-testid="stChatMessage"]:has([aria-label="Chat message from user"]) p {
+    color: #FFFFFF;
+}
+
+/* --- Sugerencias bajo el saludo ------------------------------------------ */
+.st-key-sugerencias button {
+    background: #F4F6FB;
+    border: 1px dashed #B5BFD3;
+    text-align: left;
+    justify-content: flex-start;
+    transition: all 0.15s ease;
+}
+.st-key-sugerencias button:hover {
+    background: #FDECEE;
+    border-style: solid;
+    border-color: #C8102E;
+    transform: translateY(-1px);
+}
+
+/* --- Barra lateral ------------------------------------------------------- */
+.st-key-temas button {
+    justify-content: flex-start;
+    text-align: left;
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+    min-height: 2.1rem;
+}
+.upq-leyenda {
+    font-size: 0.8rem;
+    line-height: 1.7;
+    opacity: 0.9;
+}
+.upq-punto {
+    display: inline-block;
+    width: 0.6rem;
+    height: 0.6rem;
+    border-radius: 50%;
+    margin-right: 0.35rem;
+}
