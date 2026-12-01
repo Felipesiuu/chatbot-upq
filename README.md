@@ -39,13 +39,13 @@ chatbot-upq/
 
 **1. Clonar el repositorio**
 ```bash
-git clone https://github.com/USUARIO/chatbot-upq.git
+git clone https://github.com/Felipesiuu/chatbot-upq
 cd chatbot-upq
 ```
 
 **2. Crear y activar el entorno virtual**
 ```bash
-python -m venv venv
+py -3.11 -m venv venv
 ```
 - Windows (PowerShell): `venv\Scripts\activate`
 - Linux / macOS: `source venv/bin/activate`
